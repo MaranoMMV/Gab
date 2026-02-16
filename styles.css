@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    margin-left: 10px;
+}
+
+.principal{
+    img{
+    width: 30%;
+    text-align: center;
+    display: block;
+    }
+    margin-bottom: 30px;
+
+}
+h1{
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.quadro{
+    margin: 1px;
+    width: 300px;
+    display: inline-block;
+    height: auto;
+}
+
+.quadro:hover{
+    border-radius: 7px;
+    border-color: black;
+    border-style: groove;
+    transition-duration: 3s;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.quadro img{
+    width: 200px;
+}
+
+.quadro p{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.center{
+    display: inline-block;
+    text-align: center;
+}
+
+h1{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
